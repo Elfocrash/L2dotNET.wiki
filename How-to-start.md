@@ -2,7 +2,7 @@
 
 ## Requirements
 * [Visual Studio Community 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48146)
-* [.NET Framework 4.6.1](http://getdotnet.azurewebsites.net/target-dotnet-platforms.html)
+* [.NET Framework 4.6.1](http://getdotnet.azurewebsites.net/target-dotnet-platforms.html) (included in Visual Studio 2015)
 * [MySQL Server 5.7 or higher](https://dev.mysql.com/downloads/mysql/)
 
 ## How to run?
