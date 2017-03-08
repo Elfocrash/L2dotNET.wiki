@@ -1,9 +1,9 @@
 # How to start using L2dotNET
 
 ## Requirements
-* .NET Framework 4.6.1
-* MySQL Server
-* Visual Studio 2015 Community edition
+* Visual Studio Community 2015 [Link](https://www.microsoft.com/en-us/download/details.aspx?id=48146)
+* .NET Framework 4.6.1 [Link](http://getdotnet.azurewebsites.net/target-dotnet-platforms.html)
+* MySQL Server 5.7 or higher [Link](https://dev.mysql.com/downloads/mysql/)
 
 ## How to run?
 
